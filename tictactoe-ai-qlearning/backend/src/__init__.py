@@ -1,0 +1,2 @@
+"""Tic-Tac-Toe AI - Backend package."""
+__version__ = "1.0.0"
